@@ -1,0 +1,8 @@
+{
+  "name": "ESP32 Smart Display",
+  "description": "Web simulator and companion portal for the ESP32-S3 3.5-inch 320x480 Capacitive Touch Smart Display (Clock/Lunar, Weather, Calculator, Games, JK-BMS Decoder, Visualizer, Radio, and Device Web Portal).",
+  "requestFramePermissions": [
+    "microphone",
+    "geolocation"
+  ]
+}

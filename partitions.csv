@@ -1,6 +1,0 @@
-# Name,   Type, SubType, Offset,   Size,     Flags
-# Bang phan vung cho ESP32-S3 flash 16MB (khop FlashSize=16M): app 6MB + LittleFS ~9.9MB
-nvs,      data, nvs,     0x9000,   0x5000,
-phy_init, data, phy,     0xe000,   0x1000,
-factory,  app,  factory, 0x10000,  0x600000,
-spiffs,   data, spiffs,  0x610000, 0x9F0000,
